@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "TA_QYU_v001",
+			"Path": "..\\Source\\TA_QYU_v001.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "TA_QYU_v001Editor",
+			"Path": "..\\Source\\TA_QYU_v001Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,9 @@
+{
+	"SourceFiles": [
+		"D:\\Unreal Projects\\TA_QYU_v001\\Source\\TA_QYU_v001\\TA_QYU_v001.Build.cs",
+		"D:\\Unreal Projects\\TA_QYU_v001\\Plugins\\MyTools\\Source\\MyTools\\MyTools.Build.cs",
+		"D:\\Unreal Projects\\TA_QYU_v001\\Source\\TA_QYU_v001.Target.cs",
+		"D:\\Unreal Projects\\TA_QYU_v001\\Source\\TA_QYU_v001Editor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}

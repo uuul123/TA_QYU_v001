@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\TA_QYU_v001.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\TA_QYU_v001.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\TA_QYU_v001Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Plugins">
+      <UniqueIdentifier>{BB38096A-B391-30DC-A0D4-4F3EA6B44507}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\MyTools">
+      <UniqueIdentifier>{2738CFBC-80A0-312A-B64A-57FBD4C8FFF6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\MyTools\Source">
+      <UniqueIdentifier>{B7C299FB-43D8-378B-B499-F844ABF3E9A6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\MyTools\Source\MyTools">
+      <UniqueIdentifier>{F5593348-EC24-3598-83D6-91F5FEA6681E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\MyTools\Source\MyTools\MyTools.Build.cs">
+      <Filter>Plugins\MyTools\Source\MyTools</Filter>
+    </None>
+    <Filter Include="Plugins\MyTools\Source\MyTools\Private">
+      <UniqueIdentifier>{91290F84-BCE2-3D5C-9E5C-A1A232EBB75C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\MyTools\Source\MyTools\Private\MyDebugger.cpp">
+      <Filter>Plugins\MyTools\Source\MyTools\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\MyTools\Source\MyTools\Private\MyAssetActionUtility.cpp">
+      <Filter>Plugins\MyTools\Source\MyTools\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\MyTools\Source\MyTools\Private\MyTools.cpp">
+      <Filter>Plugins\MyTools\Source\MyTools\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\MyTools\Source\MyTools\Private\CustomTabWidget.cpp">
+      <Filter>Plugins\MyTools\Source\MyTools\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\MyTools\Source\MyTools\Public">
+      <UniqueIdentifier>{55DF406C-F724-3C21-9061-25E413932612}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\MyTools\Source\MyTools\Public\MyDebugger.h">
+      <Filter>Plugins\MyTools\Source\MyTools\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\MyTools\Source\MyTools\Public\MyAssetActionUtility.h">
+      <Filter>Plugins\MyTools\Source\MyTools\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\MyTools\Source\MyTools\Public\MyTools.h">
+      <Filter>Plugins\MyTools\Source\MyTools\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\MyTools\Source\MyTools\Public\CustomTabWidget.h">
+      <Filter>Plugins\MyTools\Source\MyTools\Public</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\MyTools\MyTools.uplugin">
+      <Filter>Plugins\MyTools</Filter>
+    </None>
+    <Filter Include="Plugins\MyTools\Resources">
+      <UniqueIdentifier>{C7C3EB81-6FA1-3199-A374-1D173AA57D6F}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\MyTools\Resources\Icon128.png">
+      <Filter>Plugins\MyTools\Resources</Filter>
+    </None>
+    <Filter Include="Source\TA_QYU_v001">
+      <UniqueIdentifier>{92A7EE75-D7E7-38F5-8353-1A3886C2B9CC}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\TA_QYU_v001\TA_QYU_v001.Build.cs">
+      <Filter>Source\TA_QYU_v001</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\TA_QYU_v001\TA_QYU_v001.cpp">
+      <Filter>Source\TA_QYU_v001</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TA_QYU_v001\TA_QYU_v001.h">
+      <Filter>Source\TA_QYU_v001</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
